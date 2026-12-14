@@ -1,0 +1,22 @@
+/* Page style */
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+/* Table style */
+table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Title style */
+h1 {
+    color: blue;
+}

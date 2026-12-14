@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modifier une personne</title>
+</head>
+<body>
+
+    <h1>Modifier une personne</h1>
+
+    <!-- Form for updating (TP slide 36) -->
+    <form action="/updatePerson" method="POST">
+
+        <label>ID:</label>
+        <input type="number" name="valId" id="form_id">
+
+        <br><br>
+
+        <label>Nom:</label>
+        <input type="text" name="valNom" id="form_nom">
+
+        <br><br>
+
+        <label>Prenom:</label>
+        <input type="text" name="valPrenom" id="form_prenom">
+
+        <br><br>
+
+        <label>Points:</label>
+        <input type="number" name="valPoints" id="form_points">
+
+        <br><br>
+
+        <input type="submit" value="Modifier">
+
+    </form>
+
+</body>
+</html>
